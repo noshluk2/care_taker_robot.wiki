@@ -10,6 +10,7 @@ Date 1-OCT-23
 - Camera Image Node
 
 ### To-Do's
+- Camera subscribe on PC
 - Odometery Generation on RVIZ digital Twin
 - Fall detection Models
 - Person Detection
