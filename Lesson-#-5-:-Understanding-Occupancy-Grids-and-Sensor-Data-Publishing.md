@@ -5,10 +5,12 @@ Date 15-OCT-23
 
 ### To-Do's
 - Camera subscribe on PC
-- Odometery Generation on RVIZ digital Twin
-- Tensorflow models
+- 4 all encoders interfacing
+- Publish all encoders at 0.5Hz frequency 
+- One node to publish  all encoder values and cmd_vel to drive ( run both and test values )
+- Utilize ros differential drive pkg to publish odometery
+- Camera model apply through PC node
 
-### Your learnings this week ?
-- How odometry is generated
+
 
 
